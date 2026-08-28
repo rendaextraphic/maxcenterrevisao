@@ -1,0 +1,1861 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="Ponto de coleta em Pirapora do Bom Jesus - SP. Consulte horários, transportadoras aceitas, localização e fale conosco pelo WhatsApp.">
+  <meta name="theme-color" content="#0F172A">
+  <title>Max Center Miranda | Ponto de Coleta - Pirapora do Bom Jesus SP</title>
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <style>
+    /* ========================================
+       RESET & BASE
+    ======================================== */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --color-bg: #F8FAFC;
+      --color-surface: #FFFFFF;
+      --color-text: #0F172A;
+      --color-text-secondary: #64748B;
+      --color-text-muted: #94A3B8;
+      --color-border: #E2E8F0;
+      --color-primary: #0F172A;
+      --color-accent: #2563EB;
+      --color-accent-hover: #1D4ED8;
+      --color-whatsapp: #25D366;
+      --color-whatsapp-hover: #1DA851;
+      --color-open: #16A34A;
+      --color-closed: #DC2626;
+      --color-star: #F59E0B;
+      --radius-sm: 8px;
+      --radius-md: 12px;
+      --radius-lg: 16px;
+      --radius-xl: 24px;
+      --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.04);
+      --shadow-md: 0 4px 12px rgba(15, 23, 42, 0.06);
+      --shadow-lg: 0 8px 24px rgba(15, 23, 42, 0.08);
+      --shadow-xl: 0 16px 40px rgba(15, 23, 42, 0.1);
+      --max-width: 720px;
+      --header-height: 76px;
+      --bottom-bar-height: 72px;
+      --safe-bottom: env(safe-area-inset-bottom, 0px);
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: var(--color-bg);
+      color: var(--color-text);
+      line-height: 1.5;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      padding-top: var(--header-height);
+      padding-bottom: calc(var(--bottom-bar-height) + var(--safe-bottom) + 16px);
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+      border: none;
+      background: none;
+    }
+
+    ul {
+      list-style: none;
+    }
+
+    /* ========================================
+       UTILITIES
+    ======================================== */
+    .container {
+      width: 100%;
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .section {
+      padding: 48px 0;
+    }
+
+    .section-title {
+      font-size: 1.5rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
+      color: var(--color-text);
+    }
+
+    .section-subtitle {
+      font-size: 0.9375rem;
+      color: var(--color-text-secondary);
+      margin-bottom: 28px;
+      line-height: 1.6;
+    }
+
+    /* ========================================
+       NAVBAR
+    ======================================== */
+    .navbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: var(--header-height);
+      background: #1E293B;
+      z-index: 200;
+      box-shadow: 0 1px 0 rgba(0, 0, 0, 0.15);
+    }
+
+    .navbar-inner {
+      max-width: 960px;
+      margin: 0 auto;
+      height: 100%;
+      padding: 0 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .navbar-brand {
+      display: flex;
+      align-items: center;
+      flex-shrink: 0;
+      min-width: 0;
+      height: 100%;
+      padding: 6px 0;
+    }
+
+    .navbar-brand img {
+      height: 56px;
+      width: auto;
+      max-width: 180px;
+      object-fit: contain;
+      display: block;
+    }
+
+    @media (min-width: 480px) {
+      .navbar-brand img {
+        height: 60px;
+        max-width: 200px;
+      }
+    }
+
+    @media (min-width: 768px) {
+      .navbar-brand img {
+        height: 64px;
+        max-width: 220px;
+      }
+    }
+
+    .navbar-nav {
+      display: flex;
+      align-items: center;
+      gap: 2px;
+    }
+
+    .navbar-link {
+      display: none;
+      align-items: center;
+      padding: 10px 14px;
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: rgba(255, 255, 255, 0.75);
+      border-radius: 8px;
+      transition: color 0.15s ease, background 0.15s ease;
+      white-space: nowrap;
+    }
+
+    .navbar-link:hover {
+      color: #FFFFFF;
+      background: rgba(255, 255, 255, 0.08);
+    }
+
+    .navbar-link:focus-visible {
+      outline: 2px solid rgba(255, 255, 255, 0.5);
+      outline-offset: 2px;
+    }
+
+    .navbar-link-contact {
+      display: inline-flex;
+      background: rgba(37, 211, 102, 0.15);
+      color: #4ADE80;
+      font-weight: 600;
+      padding: 10px 16px;
+    }
+
+    .navbar-link-contact:hover {
+      background: rgba(37, 211, 102, 0.25);
+      color: #86EFAC;
+    }
+
+    .navbar-link-contact svg {
+      width: 16px;
+      height: 16px;
+      margin-right: 6px;
+      flex-shrink: 0;
+    }
+
+    @media (min-width: 640px) {
+      .navbar-link {
+        display: inline-flex;
+      }
+      .navbar-inner {
+        padding: 0 24px;
+      }
+    }
+
+    /* Mobile menu toggle */
+    .navbar-toggle {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 40px;
+      border-radius: 8px;
+      color: rgba(255, 255, 255, 0.85);
+      transition: background 0.15s ease;
+      flex-shrink: 0;
+    }
+
+    .navbar-toggle:hover {
+      background: rgba(255, 255, 255, 0.08);
+    }
+
+    .navbar-toggle svg {
+      width: 22px;
+      height: 22px;
+    }
+
+    @media (min-width: 640px) {
+      .navbar-toggle {
+        display: none;
+      }
+    }
+
+    /* Mobile dropdown */
+    .navbar-mobile {
+      display: none;
+      position: fixed;
+      top: var(--header-height);
+      left: 0;
+      right: 0;
+      background: #1E293B;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      padding: 12px 16px 16px;
+      z-index: 199;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+    }
+
+    .navbar-mobile.open {
+      display: block;
+    }
+
+    .navbar-mobile .navbar-link {
+      display: flex;
+      width: 100%;
+      padding: 14px 16px;
+      font-size: 0.9375rem;
+      border-radius: 10px;
+    }
+
+    .navbar-mobile .navbar-link-contact {
+      margin-top: 8px;
+      justify-content: center;
+    }
+
+    @media (min-width: 640px) {
+      .navbar-mobile {
+        display: none !important;
+      }
+    }
+
+    /* ========================================
+       BUTTONS
+    ======================================== */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 14px 24px;
+      font-size: 0.9375rem;
+      font-weight: 600;
+      border-radius: var(--radius-md);
+      transition: all 0.2s ease;
+      white-space: nowrap;
+      min-height: 48px;
+      line-height: 1.2;
+    }
+
+    .btn:focus-visible {
+      outline: 2px solid var(--color-accent);
+      outline-offset: 2px;
+    }
+
+    .btn-primary {
+      background: var(--color-primary);
+      color: #FFFFFF;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .btn-primary:hover {
+      background: #1E293B;
+      transform: translateY(-1px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .btn-primary:active {
+      transform: translateY(0);
+    }
+
+    .btn-whatsapp {
+      background: var(--color-whatsapp);
+      color: #FFFFFF;
+      box-shadow: 0 2px 8px rgba(37, 211, 102, 0.3);
+    }
+
+    .btn-whatsapp:hover {
+      background: var(--color-whatsapp-hover);
+      transform: translateY(-1px);
+      box-shadow: 0 4px 12px rgba(37, 211, 102, 0.35);
+    }
+
+    .btn-whatsapp:active {
+      transform: translateY(0);
+    }
+
+    .btn-outline {
+      background: var(--color-surface);
+      color: var(--color-text);
+      border: 1.5px solid var(--color-border);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .btn-outline:hover {
+      border-color: #CBD5E1;
+      background: #F8FAFC;
+      transform: translateY(-1px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .btn-outline:active {
+      transform: translateY(0);
+    }
+
+    .btn-lg {
+      padding: 16px 28px;
+      font-size: 1rem;
+      min-height: 56px;
+      border-radius: var(--radius-lg);
+    }
+
+    .btn-full {
+      width: 100%;
+    }
+
+    .btn-icon {
+      width: 20px;
+      height: 20px;
+      flex-shrink: 0;
+    }
+
+    /* ========================================
+       HERO
+    ======================================== */
+    .hero {
+      padding: 56px 0 40px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -40%;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 140%;
+      height: 80%;
+      background: radial-gradient(ellipse at center, rgba(37, 99, 235, 0.06) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 14px;
+      background: var(--color-surface);
+      border: 1px solid var(--color-border);
+      border-radius: 100px;
+      font-size: 0.8125rem;
+      font-weight: 500;
+      color: var(--color-text-secondary);
+      margin-bottom: 24px;
+      box-shadow: var(--shadow-sm);
+      animation: fadeInUp 0.6s ease both;
+    }
+
+    .hero-badge svg {
+      width: 14px;
+      height: 14px;
+      color: var(--color-accent);
+    }
+
+    .hero-title {
+      font-size: clamp(1.75rem, 5vw, 2.5rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.15;
+      margin-bottom: 16px;
+      color: var(--color-text);
+      animation: fadeInUp 0.6s ease 0.1s both;
+    }
+
+    .hero-subtitle {
+      font-size: 1.0625rem;
+      color: var(--color-text-secondary);
+      max-width: 420px;
+      margin: 0 auto 32px;
+      line-height: 1.6;
+      animation: fadeInUp 0.6s ease 0.2s both;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      max-width: 340px;
+      margin: 0 auto;
+      animation: fadeInUp 0.6s ease 0.3s both;
+    }
+
+    @media (min-width: 480px) {
+      .hero-actions {
+        flex-direction: row;
+        max-width: 440px;
+        justify-content: center;
+      }
+      .hero-actions .btn {
+        flex: 1;
+      }
+    }
+
+    /* ========================================
+       STATUS CARD
+    ======================================== */
+    .status-section {
+      padding: 0 0 32px;
+    }
+
+    .status-card {
+      background: var(--color-surface);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      box-shadow: var(--shadow-md);
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      animation: fadeInUp 0.6s ease 0.4s both;
+    }
+
+    .status-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .status-label {
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--color-text-muted);
+    }
+
+    .status-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 14px;
+      border-radius: 100px;
+      font-size: 0.875rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+
+    .status-badge.open {
+      background: #F0FDF4;
+      color: var(--color-open);
+      border: 1px solid #BBF7D0;
+    }
+
+    .status-badge.closed {
+      background: #FEF2F2;
+      color: var(--color-closed);
+      border: 1px solid #FECACA;
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    .status-badge.open .status-dot {
+      background: var(--color-open);
+      box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.2);
+      animation: pulse 2s ease infinite;
+    }
+
+    .status-badge.closed .status-dot {
+      background: var(--color-closed);
+    }
+
+    .status-info {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .status-message {
+      font-size: 0.9375rem;
+      font-weight: 500;
+      color: var(--color-text);
+    }
+
+    .status-hours-today {
+      font-size: 0.875rem;
+      color: var(--color-text-secondary);
+    }
+
+    /* ========================================
+       LOCATION
+    ======================================== */
+    .location-card {
+      background: var(--color-surface);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+    }
+
+    .location-map {
+      position: relative;
+      width: 100%;
+      height: 220px;
+      background: #E2E8F0;
+      overflow: hidden;
+    }
+
+    .location-map iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+      display: block;
+    }
+
+    .location-map-fallback {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      background: linear-gradient(135deg, #F1F5F9 0%, #E2E8F0 100%);
+      color: var(--color-text-secondary);
+      font-size: 0.875rem;
+    }
+
+    .location-map-fallback svg {
+      width: 40px;
+      height: 40px;
+      opacity: 0.5;
+    }
+
+    .location-body {
+      padding: 24px;
+    }
+
+    .location-address {
+      display: flex;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .location-address-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: var(--radius-sm);
+      background: #EFF6FF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .location-address-icon svg {
+      width: 20px;
+      height: 20px;
+      color: var(--color-accent);
+    }
+
+    .location-address-text {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .location-address-text strong {
+      font-size: 0.9375rem;
+      font-weight: 600;
+      color: var(--color-text);
+    }
+
+    .location-address-text span {
+      font-size: 0.875rem;
+      color: var(--color-text-secondary);
+    }
+
+    .location-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    @media (min-width: 480px) {
+      .location-actions {
+        flex-direction: row;
+        flex-wrap: wrap;
+      }
+      .location-actions .btn {
+        flex: 1;
+        min-width: 140px;
+      }
+    }
+
+    /* ========================================
+       HOURS
+    ======================================== */
+    .hours-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    @media (min-width: 480px) {
+      .hours-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .hours-card {
+      background: var(--color-surface);
+      border: 1.5px solid var(--color-border);
+      border-radius: var(--radius-md);
+      padding: 20px 16px;
+      text-align: center;
+      transition: all 0.2s ease;
+      position: relative;
+    }
+
+    .hours-card:hover {
+      border-color: #CBD5E1;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .hours-card.active {
+      border-color: var(--color-accent);
+      background: #F8FAFF;
+      box-shadow: 0 0 0 1px var(--color-accent), var(--shadow-sm);
+    }
+
+    .hours-card.active::after {
+      content: 'Hoje';
+      position: absolute;
+      top: -10px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: var(--color-accent);
+      color: #FFF;
+      font-size: 0.6875rem;
+      font-weight: 700;
+      padding: 2px 10px;
+      border-radius: 100px;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+    }
+
+    .hours-card-icon {
+      width: 36px;
+      height: 36px;
+      margin: 0 auto 12px;
+      border-radius: 10px;
+      background: #F1F5F9;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .hours-card.active .hours-card-icon {
+      background: #DBEAFE;
+    }
+
+    .hours-card-icon svg {
+      width: 18px;
+      height: 18px;
+      color: var(--color-text-secondary);
+    }
+
+    .hours-card.active .hours-card-icon svg {
+      color: var(--color-accent);
+    }
+
+    .hours-card-day {
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: var(--color-text-secondary);
+      margin-bottom: 6px;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+
+    .hours-card.active .hours-card-day {
+      color: var(--color-accent);
+    }
+
+    .hours-card-time {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--color-text);
+      letter-spacing: -0.01em;
+    }
+
+    .hours-card.closed .hours-card-time {
+      color: var(--color-text-muted);
+    }
+
+    /* ========================================
+       CARRIERS
+    ======================================== */
+    .carriers-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    @media (min-width: 480px) {
+      .carriers-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .carrier-card {
+      background: var(--color-surface);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-md);
+      padding: 14px 16px;
+      transition: all 0.2s ease;
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      gap: 14px;
+      text-align: left;
+    }
+
+    .carrier-card:hover {
+      border-color: #CBD5E1;
+      box-shadow: var(--shadow-sm);
+      transform: translateY(-2px);
+    }
+
+    .carrier-logo {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+    }
+
+    .carrier-logo-text {
+      font-size: 0.75rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1;
+    }
+
+    .carrier-name {
+      font-size: 0.9375rem;
+      font-weight: 600;
+      color: var(--color-text);
+      line-height: 1.3;
+    }
+
+    .carriers-empty {
+      text-align: center;
+      padding: 40px 20px;
+      background: var(--color-surface);
+      border: 1px dashed var(--color-border);
+      border-radius: var(--radius-md);
+      color: var(--color-text-muted);
+      font-size: 0.9375rem;
+    }
+
+    /* ========================================
+       REVIEW
+    ======================================== */
+    .review-card {
+      background: var(--color-surface);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-lg);
+      padding: 32px 24px;
+      text-align: center;
+      box-shadow: var(--shadow-md);
+    }
+
+    .review-stars {
+      display: flex;
+      justify-content: center;
+      gap: 6px;
+      margin: 24px 0;
+    }
+
+    .star-btn {
+      width: 48px;
+      height: 48px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: var(--radius-sm);
+      transition: all 0.15s ease;
+      color: #E2E8F0;
+    }
+
+    .star-btn svg {
+      width: 32px;
+      height: 32px;
+      transition: all 0.15s ease;
+    }
+
+    .star-btn:hover,
+    .star-btn.active {
+      color: var(--color-star);
+    }
+
+    .star-btn:hover {
+      transform: scale(1.1);
+    }
+
+    .star-btn:focus-visible {
+      outline: 2px solid var(--color-star);
+      outline-offset: 2px;
+    }
+
+    .review-hint {
+      font-size: 0.8125rem;
+      color: var(--color-text-muted);
+      margin-bottom: 20px;
+      min-height: 20px;
+    }
+
+    /* ========================================
+       CTA WHATSAPP
+    ======================================== */
+    .cta-section {
+      padding: 48px 0;
+    }
+
+    .cta-card {
+      background: var(--color-primary);
+      border-radius: var(--radius-xl);
+      padding: 40px 28px;
+      text-align: center;
+      color: #FFFFFF;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .cta-card::before {
+      content: '';
+      position: absolute;
+      top: -50%;
+      right: -30%;
+      width: 60%;
+      height: 120%;
+      background: radial-gradient(ellipse, rgba(255,255,255,0.06) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .cta-card .section-title {
+      color: #FFFFFF;
+      margin-bottom: 8px;
+    }
+
+    .cta-card .section-subtitle {
+      color: rgba(255,255,255,0.7);
+      margin-bottom: 28px;
+    }
+
+    .cta-card .btn-whatsapp {
+      min-width: 240px;
+    }
+
+    /* ========================================
+       FOOTER
+    ======================================== */
+    .footer {
+      padding: 40px 0 24px;
+      border-top: 1px solid var(--color-border);
+      background: var(--color-surface);
+    }
+
+    .footer-content {
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+    }
+
+    .footer-brand {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .footer-brand-name {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--color-text);
+    }
+
+    .footer-address {
+      font-size: 0.875rem;
+      color: var(--color-text-secondary);
+      line-height: 1.6;
+    }
+
+    .footer-hours {
+      font-size: 0.8125rem;
+      color: var(--color-text-muted);
+      line-height: 1.7;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 20px;
+    }
+
+    .footer-link {
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: var(--color-text-secondary);
+      transition: color 0.15s ease;
+    }
+
+    .footer-link:hover {
+      color: var(--color-accent);
+    }
+
+    .footer-bottom {
+      margin-top: 8px;
+      padding-top: 20px;
+      border-top: 1px solid var(--color-border);
+      font-size: 0.75rem;
+      color: var(--color-text-muted);
+      text-align: center;
+    }
+
+    /* ========================================
+       FLOATING WHATSAPP
+    ======================================== */
+    .float-whatsapp {
+      position: fixed;
+      bottom: calc(var(--bottom-bar-height) + var(--safe-bottom) + 16px);
+      right: 16px;
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      background: var(--color-whatsapp);
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 16px rgba(37, 211, 102, 0.4);
+      z-index: 90;
+      transition: all 0.2s ease;
+    }
+
+    .float-whatsapp:hover {
+      background: var(--color-whatsapp-hover);
+      transform: scale(1.08);
+      box-shadow: 0 6px 20px rgba(37, 211, 102, 0.45);
+    }
+
+    .float-whatsapp:active {
+      transform: scale(0.96);
+    }
+
+    .float-whatsapp svg {
+      width: 28px;
+      height: 28px;
+    }
+
+    .float-whatsapp:focus-visible {
+      outline: 2px solid var(--color-whatsapp);
+      outline-offset: 3px;
+    }
+
+    @media (min-width: 768px) {
+      .float-whatsapp {
+        bottom: 24px;
+        right: 24px;
+        width: 60px;
+        height: 60px;
+      }
+      .float-whatsapp svg {
+        width: 30px;
+        height: 30px;
+      }
+    }
+
+    /* ========================================
+       MOBILE BOTTOM BAR
+    ======================================== */
+    .bottom-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: calc(var(--bottom-bar-height) + var(--safe-bottom));
+      padding-bottom: var(--safe-bottom);
+      background: var(--color-surface);
+      border-top: 1px solid var(--color-border);
+      display: flex;
+      align-items: stretch;
+      z-index: 100;
+      box-shadow: 0 -4px 20px rgba(15, 23, 42, 0.06);
+    }
+
+    .bottom-bar-item {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      color: var(--color-text-secondary);
+      font-size: 0.6875rem;
+      font-weight: 600;
+      transition: color 0.15s ease;
+      min-height: var(--bottom-bar-height);
+      letter-spacing: 0.01em;
+    }
+
+    .bottom-bar-item:hover,
+    .bottom-bar-item:active {
+      color: var(--color-accent);
+    }
+
+    .bottom-bar-item svg {
+      width: 22px;
+      height: 22px;
+    }
+
+    .bottom-bar-item.whatsapp-item {
+      color: var(--color-whatsapp);
+    }
+
+    .bottom-bar-item.whatsapp-item:hover {
+      color: var(--color-whatsapp-hover);
+    }
+
+    @media (min-width: 768px) {
+      .bottom-bar {
+        display: none;
+      }
+      body {
+        padding-bottom: 0;
+      }
+      .float-whatsapp {
+        bottom: 24px;
+      }
+    }
+
+    /* ========================================
+       ANIMATIONS
+    ======================================== */
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(16px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes pulse {
+      0%, 100% {
+        box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.2);
+      }
+      50% {
+        box-shadow: 0 0 0 6px rgba(22, 163, 74, 0.1);
+      }
+    }
+
+    .fade-in {
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 0.5s ease, transform 0.5s ease;
+    }
+
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ========================================
+       DESKTOP REFINEMENTS
+    ======================================== */
+    @media (min-width: 768px) {
+      .section {
+        padding: 64px 0;
+      }
+      .hero {
+        padding: 80px 0 48px;
+      }
+      .status-section {
+        padding: 0 0 40px;
+      }
+      .location-map {
+        height: 280px;
+      }
+      .cta-card {
+        padding: 48px 40px;
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .container {
+        padding: 0 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ========================================
+       CONFIGURAÇÕES DO PONTO DE COLETA
+       Altere as informações abaixo facilmente
+  ======================================== -->
+  <script>
+    // CONFIGURAÇÕES DO PONTO DE COLETA
+    const POINT_CONFIG = {
+      name: "Max Center Miranda",
+      address: "111 Av. Benedito Jacques Palazzoli",
+      city: "Pirapora do Bom Jesus",
+      state: "SP",
+      fullAddress: "111 Av. Benedito Jacques Palazzoli, Pirapora do Bom Jesus, SP",
+      whatsapp: "5511992343174",
+      whatsappDisplay: "+55 11 99234-3174",
+      // Links — edite quando tiver os URLs definitivos
+      googleMapsUrl: "https://www.google.com/maps/search/?api=1&query=111+Av.+Benedito+Jacques+Palazzoli%2C+Pirapora+do+Bom+Jesus%2C+SP",
+      wazeUrl: "https://waze.com/ul?q=111%20Av.%20Benedito%20Jacques%20Palazzoli%2C%20Pirapora%20do%20Bom%20Jesus%2C%20SP&navigate=yes",
+      googleReviewUrl: "https://share.google/a350CwnaRiYQSRfpA",
+      mapsEmbedUrl: "https://maps.google.com/maps?q=111+Av.+Benedito+Jacques+Palazzoli%2C+Pirapora+do+Bom+Jesus%2C+SP&t=&z=16&ie=UTF8&iwloc=&output=embed"
+    };
+
+    const OPENING_HOURS = {
+      weekdays: { open: "08:00", close: "19:00" },
+      saturday: { open: "08:00", close: "18:00" },
+      sunday: null
+    };
+
+    // Liste aqui as transportadoras aceitas.
+    // Cada item: { name: "Nome", short: "ML", color: "#HEX" }
+    const ACCEPTED_CARRIERS = [
+      { name: "Mercado Livre", short: "ML", color: "#FFE600", textColor: "#333333" },
+      { name: "Shopee Express", short: "SP", color: "#EE4D2D", textColor: "#FFFFFF" },
+      { name: "J&T Express", short: "J&T", color: "#E60012", textColor: "#FFFFFF" },
+      { name: "Total Express", short: "TE", color: "#0033A0", textColor: "#FFFFFF" }
+    ];
+  </script>
+
+  <!-- Navbar -->
+  <nav class="navbar" aria-label="Menu principal">
+    <div class="navbar-inner">
+      <a href="#inicio" class="navbar-brand" aria-label="Max Center Miranda - Início">
+        <img src="data:image/png;base64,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" alt="Max Center Miranda - Ponto de Coleta" width="223" height="128">
+      </a>
+
+      <div class="navbar-nav" role="menubar">
+        <a href="#inicio" class="navbar-link" role="menuitem">Início</a>
+        <a href="#horarios" class="navbar-link" role="menuitem">Horários</a>
+        <a href="#localizacao" class="navbar-link" role="menuitem">Como chegar</a>
+        <a href="https://wa.me/5511992343174?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20informa%C3%A7%C3%B5es%20sobre%20o%20ponto%20de%20coleta." class="navbar-link navbar-link-contact" target="_blank" rel="noopener noreferrer" role="menuitem" aria-label="Contato via WhatsApp">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.788-.741-3.401-2.425-.251-.237-.527-.544-.527-.544s-.44-.569-.127-.889c.15-.297.298-.347.447-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/>
+          </svg>
+          Contato
+        </a>
+      </div>
+
+      <button type="button" class="navbar-toggle" id="navbar-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="navbar-mobile">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"/>
+          <line x1="3" y1="12" x2="21" y2="12"/>
+          <line x1="3" y1="18" x2="21" y2="18"/>
+        </svg>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile menu -->
+  <div class="navbar-mobile" id="navbar-mobile" hidden>
+    <a href="#inicio" class="navbar-link">Início</a>
+    <a href="#horarios" class="navbar-link">Horários</a>
+    <a href="#localizacao" class="navbar-link">Como chegar</a>
+    <a href="https://wa.me/5511992343174?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20informa%C3%A7%C3%B5es%20sobre%20o%20ponto%20de%20coleta." class="navbar-link navbar-link-contact" target="_blank" rel="noopener noreferrer">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="width:18px;height:18px;margin-right:8px">
+        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.788-.741-3.401-2.425-.251-.237-.527-.544-.527-.544s-.44-.569-.127-.889c.15-.297.298-.347.447-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/>
+      </svg>
+      Contato
+    </a>
+  </div>
+
+  <header>
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+      <div class="container">
+        <div class="hero-badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+            <circle cx="12" cy="10" r="3"/>
+          </svg>
+          Pirapora do Bom Jesus - SP
+        </div>
+        <h1 class="hero-title">Seu ponto de coleta,<br>mais perto de você</h1>
+        <p class="hero-subtitle">Encontre nossa unidade, confira nossos horários e fale diretamente com nossa equipe.</p>
+        <div class="hero-actions">
+          <a href="https://wa.me/5511992343174?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20informa%C3%A7%C3%B5es%20sobre%20o%20ponto%20de%20coleta." id="btn-whatsapp-main" class="btn btn-whatsapp btn-lg" target="_blank" rel="noopener noreferrer" aria-label="Falar no WhatsApp">
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.788-.741-3.401-2.425-.251-.237-.527-.544-.527-.544s-.44-.569-.127-.889c.15-.297.298-.347.447-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/>
+            </svg>
+            Falar no WhatsApp
+          </a>
+          <a href="#localizacao" class="btn btn-outline btn-lg" aria-label="Como chegar">
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polygon points="3 11 22 2 13 21 11 13 3 11"/>
+            </svg>
+            Como chegar
+          </a>
+        </div>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <!-- Status do Ponto -->
+    <section class="status-section" aria-label="Status do ponto de coleta">
+      <div class="container">
+        <div class="status-card" id="status-card">
+          <div class="status-header">
+            <span class="status-label">Status do ponto</span>
+            <div class="status-badge closed" id="status-badge" role="status" aria-live="polite">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span id="status-text">Carregando...</span>
+            </div>
+          </div>
+          <div class="status-info">
+            <p class="status-message" id="status-message">Verificando horário...</p>
+            <p class="status-hours-today" id="status-hours-today"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Localização -->
+    <section class="section fade-in" id="localizacao" aria-labelledby="loc-title">
+      <div class="container">
+        <h2 class="section-title" id="loc-title">Onde estamos</h2>
+        <p class="section-subtitle">Venha nos visitar ou peça a rota pelo aplicativo de sua preferência.</p>
+        
+        <div class="location-card">
+          <div class="location-map" id="map-container">
+            <!-- Mapa será inserido via JS -->
+          </div>
+          <div class="location-body">
+            <div class="location-address">
+              <div class="location-address-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                  <circle cx="12" cy="10" r="3"/>
+                </svg>
+              </div>
+              <div class="location-address-text">
+                <strong id="loc-address"></strong>
+                <span id="loc-city"></span>
+              </div>
+            </div>
+            <div class="location-actions">
+              <a href="https://www.google.com/maps/search/?api=1&query=111+Av.+Benedito+Jacques+Palazzoli%2C+Pirapora+do+Bom+Jesus%2C+SP" id="btn-google-maps" class="btn btn-outline" target="_blank" rel="noopener noreferrer" aria-label="Abrir no Google Maps">
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                  <circle cx="12" cy="10" r="3"/>
+                </svg>
+                Google Maps
+              </a>
+              <a href="https://waze.com/ul?q=111%20Av.%20Benedito%20Jacques%20Palazzoli%2C%20Pirapora%20do%20Bom%20Jesus%2C%20SP&navigate=yes" id="btn-waze" class="btn btn-outline" target="_blank" rel="noopener noreferrer" aria-label="Abrir no Waze">
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12.002 0C6.517 0 2.027 4.49 2.027 9.975c0 1.96.58 3.78 1.58 5.32L2 24l8.94-2.34c.99.27 2.03.42 3.06.42 5.485 0 9.975-4.49 9.975-9.975S17.487 0 12.002 0zm0 18.15c-.89 0-1.76-.13-2.59-.38l-.59-.18-3.53.92.95-3.45-.2-.58c-.72-1.1-1.1-2.38-1.1-3.72 0-3.86 3.14-7 7-7s7 3.14 7 7-3.14 7-7 7z"/>
+                </svg>
+                Ir pelo Waze
+              </a>
+              <a href="https://wa.me/5511992343174?text=Ol%C3%A1!%20Gostaria%20de%20receber%20a%20localiza%C3%A7%C3%A3o%20do%20ponto%20de%20coleta." id="btn-whatsapp-loc" class="btn btn-whatsapp" target="_blank" rel="noopener noreferrer" aria-label="Enviar localização pelo WhatsApp">
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.788-.741-3.401-2.425-.251-.237-.527-.544-.527-.544s-.44-.569-.127-.889c.15-.297.298-.347.447-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/>
+                </svg>
+                Enviar localização
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Horários -->
+    <section class="section fade-in" id="horarios" aria-labelledby="hours-title">
+      <div class="container">
+        <h2 class="section-title" id="hours-title">Horário de atendimento</h2>
+        <p class="section-subtitle">Confira quando estamos abertos para recebê-lo.</p>
+        
+        <div class="hours-grid" id="hours-grid">
+          <div class="hours-card" data-day="weekdays" id="hours-weekdays">
+            <div class="hours-card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+                <line x1="16" y1="2" x2="16" y2="6"/>
+                <line x1="8" y1="2" x2="8" y2="6"/>
+                <line x1="3" y1="10" x2="21" y2="10"/>
+              </svg>
+            </div>
+            <div class="hours-card-day">Segunda a Sexta</div>
+            <div class="hours-card-time" id="hours-weekdays-time">08:00 — 19:00</div>
+          </div>
+          <div class="hours-card" data-day="saturday" id="hours-saturday">
+            <div class="hours-card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/>
+                <polyline points="12 6 12 12 16 14"/>
+              </svg>
+            </div>
+            <div class="hours-card-day">Sábado</div>
+            <div class="hours-card-time" id="hours-saturday-time">08:00 — 18:00</div>
+          </div>
+          <div class="hours-card closed" data-day="sunday" id="hours-sunday">
+            <div class="hours-card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/>
+                <line x1="4.93" y1="4.93" x2="19.07" y2="19.07"/>
+              </svg>
+            </div>
+            <div class="hours-card-day">Domingo</div>
+            <div class="hours-card-time">Fechado</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Transportadoras -->
+    <section class="section fade-in" id="transportadoras" aria-labelledby="carriers-title">
+      <div class="container">
+        <h2 class="section-title" id="carriers-title">Transportadoras aceitas</h2>
+        <p class="section-subtitle">Confira as transportadoras atendidas em nosso ponto de coleta.</p>
+        
+        <div class="carriers-grid" id="carriers-grid">
+          <!-- Preenchido via JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Avaliação -->
+    <section class="section fade-in" id="avaliacao" aria-labelledby="review-title">
+      <div class="container">
+        <div class="review-card">
+          <h2 class="section-title" id="review-title">Como foi sua experiência?</h2>
+          <p class="section-subtitle" style="margin-bottom: 0;">Sua opinião é muito importante para nós.</p>
+          
+          <div class="review-stars" role="group" aria-label="Selecione uma avaliação de 1 a 5 estrelas">
+            <button type="button" class="star-btn" data-value="1" aria-label="1 estrela">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </button>
+            <button type="button" class="star-btn" data-value="2" aria-label="2 estrelas">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </button>
+            <button type="button" class="star-btn" data-value="3" aria-label="3 estrelas">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </button>
+            <button type="button" class="star-btn" data-value="4" aria-label="4 estrelas">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </button>
+            <button type="button" class="star-btn" data-value="5" aria-label="5 estrelas">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </button>
+          </div>
+          
+          <p class="review-hint" id="review-hint">Toque nas estrelas para avaliar</p>
+          
+          <a href="https://share.google/a350CwnaRiYQSRfpA" id="btn-google-review" class="btn btn-primary btn-lg" target="_blank" rel="noopener noreferrer" style="display: none;" aria-label="Avaliar no Google">
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/>
+              <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/>
+              <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/>
+              <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/>
+            </svg>
+            Avaliar no Google
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA WhatsApp -->
+    <section class="cta-section fade-in" id="ajuda" aria-labelledby="cta-title">
+      <div class="container">
+        <div class="cta-card">
+          <h2 class="section-title" id="cta-title">Precisa de ajuda?</h2>
+          <p class="section-subtitle">Fale diretamente com nossa equipe pelo WhatsApp.</p>
+          <a href="https://wa.me/5511992343174?text=Ol%C3%A1!%20Preciso%20de%20ajuda%20com%20uma%20d%C3%BAvida%20sobre%20o%20ponto%20de%20coleta." id="btn-whatsapp-help" class="btn btn-whatsapp btn-lg" target="_blank" rel="noopener noreferrer" aria-label="Falar no WhatsApp">
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.788-.741-3.401-2.425-.251-.237-.527-.544-.527-.544s-.44-.569-.127-.889c.15-.297.298-.347.447-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/>
+            </svg>
+            Falar no WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <div class="footer-brand-name" id="footer-name">Max Center Miranda</div>
+          <div class="footer-address" id="footer-address"></div>
+          <div class="footer-hours">
+            Segunda a sexta: 08:00 às 19:00<br>
+            Sábado: 08:00 às 18:00<br>
+            Domingo: Fechado
+          </div>
+        </div>
+        <nav class="footer-links" aria-label="Links úteis">
+          <a href="https://wa.me/5511992343174?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20informa%C3%A7%C3%B5es%20sobre%20o%20ponto%20de%20coleta." id="footer-whatsapp" class="footer-link" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+          <a href="https://www.google.com/maps/search/?api=1&query=111+Av.+Benedito+Jacques+Palazzoli%2C+Pirapora+do+Bom+Jesus%2C+SP" id="footer-maps" class="footer-link" target="_blank" rel="noopener noreferrer">Google Maps</a>
+          <a href="https://waze.com/ul?q=111%20Av.%20Benedito%20Jacques%20Palazzoli%2C%20Pirapora%20do%20Bom%20Jesus%2C%20SP&navigate=yes" id="footer-waze" class="footer-link" target="_blank" rel="noopener noreferrer">Waze</a>
+          <a href="https://share.google/a350CwnaRiYQSRfpA" id="footer-review" class="footer-link" target="_blank" rel="noopener noreferrer">Avaliar no Google</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        &copy; <span id="footer-year"></span> Max Center Miranda — Pirapora do Bom Jesus - SP
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/5511992343174?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20informa%C3%A7%C3%B5es%20sobre%20o%20ponto%20de%20coleta." id="float-whatsapp" class="float-whatsapp" target="_blank" rel="noopener noreferrer" aria-label="Falar no WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.788-.741-3.401-2.425-.251-.237-.527-.544-.527-.544s-.44-.569-.127-.889c.15-.297.298-.347.447-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/>
+    </svg>
+  </a>
+
+  <!-- Mobile Bottom Bar -->
+  <nav class="bottom-bar" aria-label="Navegação rápida">
+    <a href="https://wa.me/5511992343174?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20informa%C3%A7%C3%B5es%20sobre%20o%20ponto%20de%20coleta." id="bar-whatsapp" class="bottom-bar-item whatsapp-item" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.788-.741-3.401-2.425-.251-.237-.527-.544-.527-.544s-.44-.569-.127-.889c.15-.297.298-.347.447-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/>
+      </svg>
+      WhatsApp
+    </a>
+    <a href="#localizacao" class="bottom-bar-item" aria-label="Rotas">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polygon points="3 11 22 2 13 21 11 13 3 11"/>
+      </svg>
+      Rotas
+    </a>
+    <a href="#avaliacao" class="bottom-bar-item" aria-label="Avaliar">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+      </svg>
+      Avaliar
+    </a>
+  </nav>
+
+  <script>
+    (function () {
+      'use strict';
+
+      // ========================================
+      // HELPERS
+      // ========================================
+      function waLink(message) {
+        const encoded = encodeURIComponent(message);
+        return `https://wa.me/${POINT_CONFIG.whatsapp}?text=${encoded}`;
+      }
+
+      function parseTime(timeStr) {
+        const [h, m] = timeStr.split(':').map(Number);
+        return h * 60 + m;
+      }
+
+      function getSaoPauloNow() {
+        const now = new Date();
+        const spStr = now.toLocaleString('en-US', { timeZone: 'America/Sao_Paulo' });
+        return new Date(spStr);
+      }
+
+      function getDayOfWeek(date) {
+        return date.getDay(); // 0 = Sunday, 1 = Monday, ..., 6 = Saturday
+      }
+
+      function getMinutesNow(date) {
+        return date.getHours() * 60 + date.getMinutes();
+      }
+
+      const DAY_NAMES = ['domingo', 'segunda-feira', 'terça-feira', 'quarta-feira', 'quinta-feira', 'sexta-feira', 'sábado'];
+
+      // ========================================
+      // STATUS LOGIC
+      // ========================================
+      function computeStatus() {
+        const now = getSaoPauloNow();
+        const day = getDayOfWeek(now);
+        const minutes = getMinutesNow(now);
+
+        let isOpen = false;
+        let todayHours = null;
+        let nextOpenMsg = '';
+
+        if (day >= 1 && day <= 5) {
+          // Segunda a Sexta
+          todayHours = OPENING_HOURS.weekdays;
+          const openMin = parseTime(todayHours.open);
+          const closeMin = parseTime(todayHours.close);
+          isOpen = minutes >= openMin && minutes < closeMin;
+
+          if (!isOpen) {
+            if (minutes < openMin) {
+              nextOpenMsg = `Abrimos hoje às ${todayHours.open}.`;
+            } else {
+              // After close
+              if (day === 5) {
+                nextOpenMsg = `Abrimos sábado às ${OPENING_HOURS.saturday.open}.`;
+              } else {
+                nextOpenMsg = `Abrimos amanhã às ${OPENING_HOURS.weekdays.open}.`;
+              }
+            }
+          }
+        } else if (day === 6) {
+          // Sábado
+          todayHours = OPENING_HOURS.saturday;
+          const openMin = parseTime(todayHours.open);
+          const closeMin = parseTime(todayHours.close);
+          isOpen = minutes >= openMin && minutes < closeMin;
+
+          if (!isOpen) {
+            if (minutes < openMin) {
+              nextOpenMsg = `Abrimos hoje às ${todayHours.open}.`;
+            } else {
+              nextOpenMsg = `Abrimos segunda-feira às ${OPENING_HOURS.weekdays.open}.`;
+            }
+          }
+        } else {
+          // Domingo
+          isOpen = false;
+          todayHours = null;
+          nextOpenMsg = `Abrimos segunda-feira às ${OPENING_HOURS.weekdays.open}.`;
+        }
+
+        return { isOpen, todayHours, nextOpenMsg, day };
+      }
+
+      function updateStatus() {
+        const { isOpen, todayHours, nextOpenMsg, day } = computeStatus();
+        const badge = document.getElementById('status-badge');
+        const text = document.getElementById('status-text');
+        const message = document.getElementById('status-message');
+        const hoursToday = document.getElementById('status-hours-today');
+
+        if (isOpen) {
+          badge.className = 'status-badge open';
+          text.textContent = 'Aberto agora';
+          message.textContent = 'Atendimento disponível';
+          if (todayHours) {
+            hoursToday.textContent = `Hoje: ${todayHours.open} — ${todayHours.close}`;
+          }
+        } else {
+          badge.className = 'status-badge closed';
+          text.textContent = 'Fechado agora';
+          message.textContent = `Fechado agora. ${nextOpenMsg}`;
+          if (todayHours) {
+            hoursToday.textContent = `Hoje: ${todayHours.open} — ${todayHours.close}`;
+          } else {
+            hoursToday.textContent = 'Hoje: Fechado';
+          }
+        }
+
+        // Highlight current day card
+        document.querySelectorAll('.hours-card').forEach(card => card.classList.remove('active'));
+        if (day >= 1 && day <= 5) {
+          document.getElementById('hours-weekdays').classList.add('active');
+        } else if (day === 6) {
+          document.getElementById('hours-saturday').classList.add('active');
+        } else {
+          document.getElementById('hours-sunday').classList.add('active');
+        }
+      }
+
+      // ========================================
+      // INIT LINKS & CONTENT
+      // ========================================
+      function initContent() {
+        // Address
+        document.getElementById('loc-address').textContent = POINT_CONFIG.address;
+        document.getElementById('loc-city').textContent = `${POINT_CONFIG.city} - ${POINT_CONFIG.state === 'SP' ? 'São Paulo' : POINT_CONFIG.state}`;
+        document.getElementById('footer-name').textContent = POINT_CONFIG.name;
+        document.getElementById('footer-address').innerHTML = `📍 ${POINT_CONFIG.address}<br>${POINT_CONFIG.city} - ${POINT_CONFIG.state}`;
+        document.getElementById('footer-year').textContent = new Date().getFullYear();
+
+        // Hours display
+        document.getElementById('hours-weekdays-time').textContent = `${OPENING_HOURS.weekdays.open} — ${OPENING_HOURS.weekdays.close}`;
+        document.getElementById('hours-saturday-time').textContent = `${OPENING_HOURS.saturday.open} — ${OPENING_HOURS.saturday.close}`;
+
+        // WhatsApp links
+        const msgMain = 'Olá! Gostaria de saber mais informações sobre o ponto de coleta.';
+        const msgLoc = 'Olá! Gostaria de receber a localização do ponto de coleta.';
+        const msgHelp = 'Olá! Preciso de ajuda com uma dúvida sobre o ponto de coleta.';
+
+        const links = {
+          main: waLink(msgMain),
+          loc: waLink(msgLoc),
+          help: waLink(msgHelp)
+        };
+
+        document.getElementById('btn-whatsapp-main').href = links.main;
+        document.getElementById('btn-whatsapp-loc').href = links.loc;
+        document.getElementById('btn-whatsapp-help').href = links.help;
+        document.getElementById('float-whatsapp').href = links.main;
+        document.getElementById('bar-whatsapp').href = links.main;
+        document.getElementById('footer-whatsapp').href = links.main;
+
+        // Maps & Waze
+        document.getElementById('btn-google-maps').href = POINT_CONFIG.googleMapsUrl;
+        document.getElementById('btn-waze').href = POINT_CONFIG.wazeUrl;
+        document.getElementById('footer-maps').href = POINT_CONFIG.googleMapsUrl;
+        document.getElementById('footer-waze').href = POINT_CONFIG.wazeUrl;
+
+        // Map embed
+        const mapContainer = document.getElementById('map-container');
+        if (POINT_CONFIG.mapsEmbedUrl) {
+          const iframe = document.createElement('iframe');
+          iframe.src = POINT_CONFIG.mapsEmbedUrl;
+          iframe.title = `Mapa - ${POINT_CONFIG.fullAddress}`;
+          iframe.loading = 'lazy';
+          iframe.referrerPolicy = 'no-referrer-when-downgrade';
+          iframe.allowFullscreen = true;
+          mapContainer.appendChild(iframe);
+        }
+
+        // Review button
+        const reviewBtn = document.getElementById('btn-google-review');
+        if (POINT_CONFIG.googleReviewUrl) {
+          reviewBtn.href = POINT_CONFIG.googleReviewUrl;
+          document.getElementById('footer-review').href = POINT_CONFIG.googleReviewUrl;
+          document.getElementById('footer-review').target = '_blank';
+          document.getElementById('footer-review').rel = 'noopener noreferrer';
+        }
+
+        // Carriers
+        const carriersGrid = document.getElementById('carriers-grid');
+        if (ACCEPTED_CARRIERS.length === 0) {
+          carriersGrid.innerHTML = '<div class="carriers-empty">As transportadoras aceitas serão listadas em breve.</div>';
+        } else {
+          carriersGrid.innerHTML = ACCEPTED_CARRIERS.map(c => {
+            const name = typeof c === 'string' ? c : c.name;
+            const short = typeof c === 'string' ? c.substring(0, 2).toUpperCase() : (c.short || name.substring(0, 2).toUpperCase());
+            const color = typeof c === 'string' ? '#F1F5F9' : (c.color || '#F1F5F9');
+            const textColor = typeof c === 'string' ? '#64748B' : (c.textColor || '#0F172A');
+            return `
+            <div class="carrier-card">
+              <div class="carrier-logo" style="background:${color};color:${textColor}" aria-hidden="true">
+                <span class="carrier-logo-text">${short}</span>
+              </div>
+              <span class="carrier-name">${name}</span>
+            </div>`;
+          }).join('');
+        }
+      }
+
+      // ========================================
+      // STAR RATING
+      // ========================================
+      function initStars() {
+        const stars = document.querySelectorAll('.star-btn');
+        const hint = document.getElementById('review-hint');
+        const reviewBtn = document.getElementById('btn-google-review');
+        let selected = 0;
+
+        stars.forEach(btn => {
+          btn.addEventListener('click', () => {
+            selected = parseInt(btn.dataset.value, 10);
+            stars.forEach(s => {
+              const val = parseInt(s.dataset.value, 10);
+              s.classList.toggle('active', val <= selected);
+            });
+            const labels = ['', 'Ruim', 'Regular', 'Bom', 'Muito bom', 'Excelente!'];
+            hint.textContent = labels[selected] || '';
+            
+            if (POINT_CONFIG.googleReviewUrl) {
+              reviewBtn.style.display = 'inline-flex';
+              reviewBtn.href = POINT_CONFIG.googleReviewUrl;
+            } else {
+              // Even without URL, show the button but it will do nothing useful
+              // Better: always show and let user know
+              reviewBtn.style.display = 'inline-flex';
+              if (!POINT_CONFIG.googleReviewUrl) {
+                reviewBtn.removeAttribute('href');
+                reviewBtn.addEventListener('click', (e) => {
+                  e.preventDefault();
+                  alert('O link de avaliação do Google será disponibilizado em breve.');
+                }, { once: true });
+              }
+            }
+          });
+
+          btn.addEventListener('mouseenter', () => {
+            const val = parseInt(btn.dataset.value, 10);
+            stars.forEach(s => {
+              const v = parseInt(s.dataset.value, 10);
+              s.classList.toggle('active', v <= val);
+            });
+          });
+        });
+
+        document.querySelector('.review-stars').addEventListener('mouseleave', () => {
+          stars.forEach(s => {
+            const val = parseInt(s.dataset.value, 10);
+            s.classList.toggle('active', val <= selected);
+          });
+        });
+      }
+
+      // ========================================
+      // SCROLL ANIMATIONS
+      // ========================================
+      function initScrollAnimations() {
+        const elements = document.querySelectorAll('.fade-in');
+        if (!('IntersectionObserver' in window)) {
+          elements.forEach(el => el.classList.add('visible'));
+          return;
+        }
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+        elements.forEach(el => observer.observe(el));
+      }
+
+      // ========================================
+      // MOBILE MENU
+      // ========================================
+      function initMobileMenu() {
+        const toggle = document.getElementById('navbar-toggle');
+        const mobile = document.getElementById('navbar-mobile');
+        if (!toggle || !mobile) return;
+
+        toggle.addEventListener('click', () => {
+          const isOpen = mobile.classList.toggle('open');
+          mobile.hidden = !isOpen;
+          toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+          toggle.setAttribute('aria-label', isOpen ? 'Fechar menu' : 'Abrir menu');
+        });
+
+        // Close on link click
+        mobile.querySelectorAll('a').forEach(link => {
+          link.addEventListener('click', () => {
+            mobile.classList.remove('open');
+            mobile.hidden = true;
+            toggle.setAttribute('aria-expanded', 'false');
+            toggle.setAttribute('aria-label', 'Abrir menu');
+          });
+        });
+
+        // Close on outside click
+        document.addEventListener('click', (e) => {
+          if (!mobile.classList.contains('open')) return;
+          if (!mobile.contains(e.target) && !toggle.contains(e.target)) {
+            mobile.classList.remove('open');
+            mobile.hidden = true;
+            toggle.setAttribute('aria-expanded', 'false');
+            toggle.setAttribute('aria-label', 'Abrir menu');
+          }
+        });
+      }
+
+      // ========================================
+      // BOOT
+      // ========================================
+      document.addEventListener('DOMContentLoaded', () => {
+        initContent();
+        updateStatus();
+        initStars();
+        initScrollAnimations();
+        initMobileMenu();
+
+        // Update status every minute
+        setInterval(updateStatus, 60000);
+      });
+    })();
+  </script>
+</body>
+</html>
